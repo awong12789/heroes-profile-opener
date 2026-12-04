@@ -21,7 +21,7 @@ This relies on undocumented game behavior, so a game patch could change it.
 
 ## Usage
 
-Requires Python 3.8+. `lobby_watcher.py` has no third-party dependencies.
+Requires Python 3.8+. There are no third-party dependencies.
 
 ```bash
 python lobby_watcher.py          # watch in the background, open tabs for each new match
@@ -64,10 +64,3 @@ Otherwise it falls back to your default browser, which can't be forced into a se
 - Heroes Profile pages are behind Cloudflare, so this tool only opens the pages. It does
   not scrape them. For data in your own code, Heroes Profile has a paid
   [API](https://api.heroesprofile.com/docs).
-
-## Screenshot version (legacy)
-
-`main.py` is the original approach: pick a screenshot of the loading screen and it reads the
-names with Tesseract OCR. It needs [Tesseract](https://github.com/tesseract-ocr/tesseract)
-installed and the packages in `requirements.txt`. It only reads names, not the `#1234`, and
-the pixel positions assume a 1920x1080 screenshot.
